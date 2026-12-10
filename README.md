@@ -1,10 +1,5 @@
 # Window VM
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
-
 Standalone BotGuard VM runner in Node.js (`node:vm`) and compiled Windows binary.
 
 ## Legal Disclaimer / Cảnh báo pháp lý
