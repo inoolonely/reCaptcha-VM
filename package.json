@@ -1,0 +1,9 @@
+{
+  "name": "window-vm",
+  "version": "1.0.0",
+  "description": "Standalone BotGuard VM runner",
+  "main": "engine/window/vm_runner.js",
+  "scripts": {
+    "start": "node engine/window/vm_runner.js"
+  }
+}
